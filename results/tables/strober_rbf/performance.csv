@@ -1,0 +1,8 @@
+stage,panel,n,n_genes,mae,spearman_rho,mean_baseline_mae,analysis_scope
++IWP2,predictor,12,4,19.767939931600207,-0.99124495269876,19.37272727272727,nested_leave_one_line_out_training_fold_TMM
++IWP2,canonical,12,5,21.42787068512922,-0.886165982448008,19.37272727272727,nested_leave_one_line_out_training_fold_TMM
+-IWP2,predictor,12,4,18.209132427786056,0.5919448657459025,19.37272727272727,nested_leave_one_line_out_training_fold_TMM
+-IWP2,canonical,12,4,21.406650415328926,0.49387116017853416,19.37272727272727,nested_leave_one_line_out_training_fold_TMM
++INS,predictor,12,4,17.538249148638844,0.4098079839779326,19.37272727272727,nested_leave_one_line_out_training_fold_TMM
++INS,canonical_no_tnnt2,12,5,12.435931475435781,0.7005264683383464,19.37272727272727,nested_leave_one_line_out_training_fold_TMM
++INS,canonical_with_tnnt2,12,5,10.595965459785189,0.7425580564386471,19.37272727272727,nested_leave_one_line_out_training_fold_TMM

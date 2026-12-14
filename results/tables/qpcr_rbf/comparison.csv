@@ -1,0 +1,5 @@
+stage,panel,predictor_mae,canonical_mae,canonical_minus_predictor_mae,analysis_scope
++IWP2,canonical,6.8009494259076995,15.34363769443958,8.542688268531881,nested_leave_one_batch_out
+-IWP2,canonical,17.810420083216723,18.771125847086214,0.9607057638694911,nested_leave_one_batch_out
++INS,canonical_no_tnnt2,9.856925608927577,12.644497581035541,2.7875719721079637,nested_leave_one_batch_out
++INS,canonical_with_tnnt2,9.856925608927577,7.310322211705707,-2.54660339722187,nested_leave_one_batch_out

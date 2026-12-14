@@ -1,0 +1,9 @@
+# Use consistent line endings across platforms.
+* text=auto eol=lf
+
+# Preserve data and exported figures without line-ending conversion.
+*.csv -text
+*.gz binary
+*.xlsx binary
+*.pdf binary
+*.png binary

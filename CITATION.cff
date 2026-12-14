@@ -1,0 +1,71 @@
+cff-version: 1.2.0
+type: software
+title: "Selected gene panels predict final cardiomyocyte purity during directed differentiation of human pluripotent stem cells"
+message: >-
+  Please cite the associated manuscript in preferred-citation. Its author list
+  and order are provisional; verify the finalized metadata before citing.
+license: MIT
+authors:
+  - family-names: Park
+    given-names: Chanhyung
+  - family-names: Feeney
+    given-names: Austin K.
+  - family-names: Zhang
+    given-names: Xiaotian
+  - family-names: Palecek
+    given-names: Sean P.
+preferred-citation:
+  type: article
+  journal: bioRxiv
+  year: 2026
+  doi: 10.64898/2026.01.08.698025
+  notes: "Provisional manuscript author list and order; authorship is not finalized."
+  title: >-
+    Early multi-omic signatures and machine learning models predict cardiomyocyte
+    differentiation efficiency and enable robust hPSC differentiation to cardiomyocytes
+  authors:
+    - family-names: Feeney
+      given-names: Austin K.
+    - family-names: Simmons
+      given-names: Aaron D.
+    - family-names: Bayne
+      given-names: Elizabeth F.
+    - family-names: Zhu
+      given-names: Yanlong
+    - family-names: Pentes
+      given-names: Mason R.
+    - family-names: Cobra
+      given-names: Paulo F.
+    - family-names: Zhang
+      given-names: Jianhua
+    - family-names: Kamp
+      given-names: Timothy J.
+    - family-names: Ge
+      given-names: Ying
+    - family-names: Palecek
+      given-names: Sean P.
+references:
+  - type: article
+    title: "Dynamic genetic regulation of gene expression during cellular differentiation"
+    authors:
+      - family-names: Strober
+        given-names: B. J.
+      - family-names: Elorbany
+        given-names: R.
+      - family-names: Rhodes
+        given-names: K.
+      - family-names: Krishnan
+        given-names: N.
+      - family-names: Tayeb
+        given-names: K.
+      - family-names: Battle
+        given-names: A.
+      - family-names: Gilad
+        given-names: Y.
+    journal: Science
+    year: 2019
+    volume: 364
+    issue: 6447
+    start: 1287
+    end: 1290
+    doi: 10.1126/science.aaw0040
